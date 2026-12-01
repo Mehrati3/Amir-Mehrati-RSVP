@@ -12,28 +12,39 @@ const geistMono = Geist_Mono({
   subsets: ["latin"],
 });
 
+
 export const metadata: Metadata = {
-   title: "Amir & Méhrati's Wedding RSVP",
+  metadataBase: new URL("https://amir-mehrati-rsvp.vercel.app"),
+
+  title: "Amir & Méhrati's Wedding RSVP",
   description: "Join us on our wedding day!",
+
   openGraph: {
     title: "Amir & Méhrati's Wedding RSVP",
     description: "Join us on our wedding day!",
+    url: "https://amir-mehrati-rsvp.vercel.app/",
     siteName: "Amir & Méhrati",
     images: [
       {
-        url: "/lastt.png",
-        width: 1200,
-        height: 630,
+        url: "https://amir-mehrati-rsvp.vercel.app/lastt.png",
         alt: "Amir & Méhrati's Wedding",
       },
     ],
     type: "website",
   },
 
+  twitter: {
+    card: "summary_large_image",
+    title: "Amir & Méhrati's Wedding RSVP",
+    description: "Join us on our wedding day!",
+    images: ["https://amir-mehrati-rsvp.vercel.app/lastt.png"],
+  },
+
   icons: {
     icon: "/favicon.ico",
   },
 };
+
 
 export default function RootLayout({
   children,
