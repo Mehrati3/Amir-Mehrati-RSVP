@@ -23,7 +23,6 @@ export const metadata: Metadata = {
   openGraph: {
     title: "Amir & Méhrati's Wedding RSVP",
     description: "Join us on our wedding day!",
-    url: "https://amir-mehrati-rsvp.vercel.app/",
     siteName: "Amir & Méhrati",
     type: "website",
     images: [
