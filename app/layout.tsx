@@ -13,6 +13,7 @@ const geistMono = Geist_Mono({
 });
 
 
+
 export const metadata: Metadata = {
   metadataBase: new URL("https://amir-mehrati-rsvp.vercel.app"),
 
@@ -24,20 +25,22 @@ export const metadata: Metadata = {
     description: "Join us on our wedding day!",
     url: "https://amir-mehrati-rsvp.vercel.app/",
     siteName: "Amir & Méhrati",
+    type: "website",
     images: [
       {
-        url: "https://amir-mehrati-rsvp.vercel.app/lastt.png",
+        url: "/landscape.png",
+        width: 1648,
+        height: 912,
         alt: "Amir & Méhrati's Wedding",
       },
     ],
-    type: "website",
   },
 
   twitter: {
     card: "summary_large_image",
     title: "Amir & Méhrati's Wedding RSVP",
     description: "Join us on our wedding day!",
-    images: ["https://amir-mehrati-rsvp.vercel.app/lastt.png"],
+    images: ["/landscape.png"],
   },
 
   icons: {
