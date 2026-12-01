@@ -28,10 +28,11 @@ export const metadata: Metadata = {
     type: "website",
     images: [
       {
-        url: "/landscape.jpg",
-        width: 1648,
-        height: 912,
+        url: "/landscape-share.jpg",
+        width: 1200,
+        height: 630,
         alt: "Amir & Méhrati's Wedding",
+         type: "image/jpeg",
       },
     ],
   },
@@ -40,7 +41,7 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     title: "Amir & Méhrati's Wedding RSVP",
     description: "Join us on our wedding day!",
-    images: ["/landscape.jpg"],
+    images: ["/landscape-share.jpg"],
   },
 
   icons: {
